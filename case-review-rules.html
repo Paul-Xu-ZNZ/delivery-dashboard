@@ -246,7 +246,8 @@ td strong{color:var(--ink)}
     <span class="kicker">📋 交付运营中心 · 案例审核 SOP</span>
     <h1>案例审核规则手册</h1>
     <div class="meta">
-      <span>📅 版本日期：2026-10-12</span>
+      <span>📅 版本日期：2026-10-13</span>
+      <span>🔄 本次更新：新增第 8 节「审核时效要求」</span>
       <span>📊 数据样本：158 条不通过记录</span>
       <span>🎯 用途：新审核专员规则对齐</span>
       <span>✍️ 维护：徐逸凡（Paul）</span>
@@ -264,6 +265,7 @@ td strong{color:var(--ink)}
     <a href="#s5">⑤ 模糊脱敏规则</a>
     <a href="#s6">⑥ 审核操作规范</a>
     <a href="#s7">⑦ 审核员 Checklist</a>
+    <a href="#s8">⑧ 审核时效要求</a>
   </div>
 </nav>
 
@@ -571,13 +573,7 @@ td strong{color:var(--ink)}
 
   <div class="card">
     <h3><span class="dot"></span>5.3 不同模糊需求对应的操作流程</h3>
-    <div class="grid3">
-      <div class="mini">
-        <h4><span class="emoji">🏫</span> 毕业学校 / 本科专业模糊</h4>
-        <p>在<strong>线上化系统交流群</strong>提报模糊案例需求，格式如下：</p>
-        <div class="code"><span class="c">// 提报格式</span><br>客户姓名 <span class="k">+</span> uid+offer<span class="k">关联的</span>录取项目<br><span class="k">+</span> 指南者留学官网的案例链接<br><span class="k">+</span> 毕业学校需模糊成<span class="s">某财经类院校</span><br><span class="k">+</span> 本科专业需模糊成<span class="s">某商科专业</span></div>
-        <p style="margin-top:8px">模糊完成后由 <strong>徐逸凡（Paul）</strong> 在对应话题下回复「已完成」。</p>
-      </div>
+    <div class="grid2">
       <div class="mini">
         <h4><span class="emoji">📝</span> 主要经历模糊</h4>
         <p>售后可<strong>自行在案例录入界面</strong>进行模糊，操作顺序：</p>
@@ -588,11 +584,9 @@ td strong{color:var(--ink)}
         </div>
       </div>
       <div class="mini">
-        <h4><span class="emoji">💬</span> 其他模糊需求</h4>
-        <p>在「线上化系统交流群」提报，格式：</p>
-        <div class="code"><span class="c">// 提报格式</span><br>客户 ID <span class="k">&amp;</span> 客户姓名<br>需要模糊的信息<br>具体要求</div>
-        <p style="margin-top:8px"><strong>示例：</strong></p>
-        <div class="code" style="font-size:12px">易思宏 208024 offer项目：HKU MSc Electronic Commerce &amp; Internet Computing<br>https://www.compassedu.hk/newst_39068<br>需要模糊学生姓名、院校名称以及对应的实习内容。辛苦老师！</div>
+        <h4><span class="emoji">🏫</span> 其他模糊需求</h4>
+        <p>其他无法自行处理的模糊需求（如毕业学校、本科专业、姓名、院校名称等），统一在<strong>线上化系统交流群</strong>提报。</p>
+        <div class="code" style="margin-top:10px"><span class="c">// 提报格式</span><br>客户 ID <span class="k">&amp;</span> 客户姓名<br>需要模糊的信息<br>具体要求</div>
       </div>
     </div>
   </div>
@@ -678,12 +672,34 @@ td strong{color:var(--ink)}
   </div>
 </section>
 
+<!-- ============ 8. 审核时效要求 ============ -->
+<section id="s8">
+  <div class="sec-head"><div class="sec-num">8</div><h2>审核时效要求</h2></div>
+  <p class="sec-desc">案例审核采用 <b>每日固定审核窗口</b>：当日 17:00 之前提交的案例，于当日 17:00-18:00 完成审核；当日 17:00 之后提交的，顺延至次日同一窗口审核。售后侧按此时间点对账，运营侧按此时间点考核。</p>
+
+  <div class="card primary-card">
+    <h3><span class="dot"></span>🕔 固定审核窗口 · 每日 17:00 - 18:00</h3>
+    <div class="grid2">
+      <div class="mini" style="box-shadow:none">
+        <h4><span class="emoji">⏰</span> 当日 17:00 之前提交</h4>
+        <p>当日 <b>17:00 - 18:00</b> 完成审核（含判定、驳回原因填写、提交）。<br><br>
+        <span class="tag ct-green">最长等待 ≤ 1 小时</span>　<span class="tag ct-blue">当日闭环</span></p>
+      </div>
+      <div class="mini" style="box-shadow:none">
+        <h4><span class="emoji">🌙</span> 当日 17:00 之后提交</h4>
+        <p>顺延至 <b>次日 17:00 - 18:00</b> 完成审核。<br><br>
+        <span class="tag ct-amber">最长等待 ≤ 24 小时</span>　<span class="tag ct-blue">次日闭环</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
 </div>
 
 <footer class="footer">
   <div class="wrap">
     <p>案例审核规则手册 · 交付运营中心</p>
-    <p style="margin-top:6px">数据来源：8.17 各地区申请成率（案例数据2，158 条不通过记录）｜ 维护人：徐逸凡（Paul）｜ 版本日期：2026-10-12</p>
+    <p style="margin-top:6px">数据来源：8.17 各地区申请成率（案例数据2，158 条不通过记录）｜ 维护人：徐逸凡（Paul）｜ 版本日期：2026-10-13（v1.1 新增第 8 节审核时效要求）</p>
   </div>
 </footer>
 
