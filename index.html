@@ -489,7 +489,7 @@
   <div class="chart-grid">
     <div class="card full-width">
       <div class="card-title">修改预计网申时间 · 原因分布</div>
-      <div class="card-subtitle">按组别归类统计 · 原因分布</div>
+      <div class="card-subtitle">按组长分组统计 · 原因分布</div>
       <div id="reasonBars"></div>
     </div>
   </div>
@@ -540,17 +540,17 @@
 
 <script>
 const DATA = {
-  "period": "11.16-11.22",
-  "updated": "2026-11-23",
+  "period": "11.23-11.29",
+  "updated": "2026-11-30",
   "kpis": {
-    "total_clients": 12,
+    "total_clients": 26,
     "outline_overdue": 0,
     "outline_overdue_rate": 0.0,
     "comm_overdue": 0,
-    "avg_delivery_days": 3.1,
-    "delivery_overdue_count": 5,
-    "no_meeting_count": 2,
-    "overdue_apply_count": 52
+    "avg_delivery_days": 4.8,
+    "delivery_overdue_count": 0,
+    "no_meeting_count": 9,
+    "overdue_apply_count": 23
   },
   "person_outline": [
     {
@@ -568,7 +568,7 @@ const DATA = {
     {
       "person": "高伟杰",
       "dept": "交付七部",
-      "total_clients": 0,
+      "total_clients": 1,
       "total_overdue": 0
     },
     {
@@ -580,7 +580,7 @@ const DATA = {
     {
       "person": "刘晓楠",
       "dept": "交付一部",
-      "total_clients": 2,
+      "total_clients": 5,
       "total_overdue": 0
     },
     {
@@ -592,7 +592,7 @@ const DATA = {
     {
       "person": "谢子月",
       "dept": "交付三部",
-      "total_clients": 1,
+      "total_clients": 0,
       "total_overdue": 0
     },
     {
@@ -604,25 +604,25 @@ const DATA = {
     {
       "person": "袁嘉艺",
       "dept": "交付二部",
-      "total_clients": 2,
+      "total_clients": 1,
       "total_overdue": 0
     },
     {
       "person": "赵倩倩",
       "dept": "交付二部",
-      "total_clients": 5,
+      "total_clients": 10,
       "total_overdue": 0
     },
     {
       "person": "梁家鑫",
       "dept": "交付三部",
-      "total_clients": 0,
+      "total_clients": 1,
       "total_overdue": 0
     },
     {
       "person": "胡磊",
       "dept": "交付一部",
-      "total_clients": 0,
+      "total_clients": 1,
       "total_overdue": 0
     },
     {
@@ -634,7 +634,7 @@ const DATA = {
     {
       "person": "谷伟",
       "dept": "交付二部",
-      "total_clients": 0,
+      "total_clients": 3,
       "total_overdue": 0
     },
     {
@@ -646,19 +646,25 @@ const DATA = {
     {
       "person": "朱静",
       "dept": "交付一部",
-      "total_clients": 0,
+      "total_clients": 1,
+      "total_overdue": 0
+    },
+    {
+      "person": "曹芃",
+      "dept": "交付二部",
+      "total_clients": 1,
       "total_overdue": 0
     }
   ],
   "dept_outline": [
     {
       "dept": "交付一部",
-      "total": 2,
+      "total": 7,
       "overdue": 0
     },
     {
       "dept": "交付二部",
-      "total": 7,
+      "total": 15,
       "overdue": 0
     },
     {
@@ -673,70 +679,66 @@ const DATA = {
     },
     {
       "dept": "交付七部",
-      "total": 0,
+      "total": 1,
       "overdue": 0
     },
     {
       "dept": "总体",
-      "total": 12,
+      "total": 26,
       "overdue": 0
     }
   ],
   "outline_reason_counts": [
     {
       "reason": "1",
-      "count": 25
+      "count": 10
     },
     {
-      "reason": "学生考研12.20进群",
-      "count": 5
+      "reason": "学生忙",
+      "count": 4
+    },
+    {
+      "reason": "/",
+      "count": 4
+    },
+    {
+      "reason": "期末备考 提纲提交时间调整",
+      "count": 4
     },
     {
       "reason": "调整",
-      "count": 4
-    },
-    {
-      "reason": "学生校内作业多，18号才有时间语言",
-      "count": 4
-    },
-    {
-      "reason": "策略调整",
-      "count": 4
-    },
-    {
-      "reason": "学生重新定校",
-      "count": 4
-    },
-    {
-      "reason": "-",
       "count": 3
     },
     {
-      "reason": "文书语音",
+      "reason": "文书老师首次语音",
+      "count": 3
+    },
+    {
+      "reason": "cv和ps时间太紧",
+      "count": 3
+    },
+    {
+      "reason": "文书需要脑暴",
+      "count": 3
+    },
+    {
+      "reason": "需要文书首次语音后填写",
       "count": 2
     },
     {
-      "reason": "考研",
+      "reason": "学生比较忙约定周五前cv",
       "count": 2
     },
     {
-      "reason": "进度调整",
+      "reason": "时间紧凑",
       "count": 2
     },
     {
-      "reason": "等文书和客户语音再填写",
+      "reason": "约语音",
       "count": 2
     },
     {
-      "reason": "申请安排",
-      "count": 2
-    },
-    {
-      "reason": "手动催了小一个月了，再让系统催催",
-      "count": 2
-    },
-    {
-      "reason": "需要文书头脑风暴后再填写",
+      "reason": "等文书头脑风暴后再确定提纲填写时间",
       "count": 2
     },
     {
@@ -744,47 +746,35 @@ const DATA = {
       "count": 1
     },
     {
-      "reason": "梳理经历",
+      "reason": "科研加毕设，毕设要明年才能定下",
       "count": 1
     },
     {
-      "reason": "网申安排",
+      "reason": "特殊文书",
       "count": 1
     },
     {
-      "reason": "与客户协调修改",
+      "reason": "-",
       "count": 1
     },
     {
-      "reason": "新项目",
+      "reason": "加申offer多多",
       "count": 1
     },
     {
-      "reason": "按照客户情况调整",
+      "reason": "加申专业",
       "count": 1
     },
     {
-      "reason": "编写内容比较多，需要斟酌",
+      "reason": "策略调整",
       "count": 1
     },
     {
-      "reason": "根据客户情况调整",
+      "reason": "海本找推荐人困难",
       "count": 1
     },
     {
-      "reason": "该方向只有一个项目、学生最近比较繁忙在备考雅思；沟通后调整ddl时间",
-      "count": 1
-    },
-    {
-      "reason": "--",
-      "count": 1
-    },
-    {
-      "reason": "客户要求",
-      "count": 1
-    },
-    {
-      "reason": "文书老师语音",
+      "reason": "新加的方向",
       "count": 1
     }
   ],
@@ -800,9 +790,9 @@ const DATA = {
     {
       "person": "陈燕",
       "dept": "交付六部",
-      "ontime": 1,
+      "ontime": 0,
       "overdue": 0,
-      "no_data": 1,
+      "no_data": 2,
       "total": 2
     },
     {
@@ -810,8 +800,8 @@ const DATA = {
       "dept": "交付七部",
       "ontime": 0,
       "overdue": 0,
-      "no_data": 0,
-      "total": 0
+      "no_data": 1,
+      "total": 1
     },
     {
       "person": "葛丹丹",
@@ -826,8 +816,8 @@ const DATA = {
       "dept": "交付一部",
       "ontime": 2,
       "overdue": 0,
-      "no_data": 0,
-      "total": 2
+      "no_data": 3,
+      "total": 5
     },
     {
       "person": "陆倩倩",
@@ -840,10 +830,10 @@ const DATA = {
     {
       "person": "谢子月",
       "dept": "交付三部",
-      "ontime": 1,
+      "ontime": 0,
       "overdue": 0,
       "no_data": 0,
-      "total": 1
+      "total": 0
     },
     {
       "person": "姚家鑫",
@@ -856,34 +846,34 @@ const DATA = {
     {
       "person": "袁嘉艺",
       "dept": "交付二部",
-      "ontime": 2,
+      "ontime": 0,
       "overdue": 0,
-      "no_data": 0,
-      "total": 2
+      "no_data": 1,
+      "total": 1
     },
     {
       "person": "赵倩倩",
       "dept": "交付二部",
-      "ontime": 4,
+      "ontime": 8,
       "overdue": 0,
-      "no_data": 1,
-      "total": 5
+      "no_data": 2,
+      "total": 10
     },
     {
       "person": "梁家鑫",
       "dept": "交付三部",
-      "ontime": 0,
+      "ontime": 1,
       "overdue": 0,
       "no_data": 0,
-      "total": 0
+      "total": 1
     },
     {
       "person": "胡磊",
       "dept": "交付一部",
-      "ontime": 0,
+      "ontime": 1,
       "overdue": 0,
       "no_data": 0,
-      "total": 0
+      "total": 1
     },
     {
       "person": "王婉秋",
@@ -896,10 +886,10 @@ const DATA = {
     {
       "person": "谷伟",
       "dept": "交付二部",
-      "ontime": 0,
+      "ontime": 3,
       "overdue": 0,
       "no_data": 0,
-      "total": 0
+      "total": 3
     },
     {
       "person": "蔡丽佳",
@@ -912,26 +902,34 @@ const DATA = {
     {
       "person": "朱静",
       "dept": "交付一部",
-      "ontime": 0,
+      "ontime": 1,
       "overdue": 0,
       "no_data": 0,
-      "total": 0
+      "total": 1
+    },
+    {
+      "person": "曹芃",
+      "dept": "交付二部",
+      "ontime": 1,
+      "overdue": 0,
+      "no_data": 0,
+      "total": 1
     }
   ],
   "dept_comm": [
     {
       "dept": "交付一部",
       "overdue": 0,
-      "no_data": 0,
-      "ontime": 2,
-      "total": 2
+      "no_data": 3,
+      "ontime": 4,
+      "total": 7
     },
     {
       "dept": "交付二部",
       "overdue": 0,
-      "no_data": 1,
-      "ontime": 6,
-      "total": 7
+      "no_data": 3,
+      "ontime": 12,
+      "total": 15
     },
     {
       "dept": "交付三部",
@@ -943,32 +941,44 @@ const DATA = {
     {
       "dept": "交付六部",
       "overdue": 0,
-      "no_data": 1,
-      "ontime": 1,
+      "no_data": 2,
+      "ontime": 0,
       "total": 2
     },
     {
       "dept": "交付七部",
       "overdue": 0,
-      "no_data": 0,
+      "no_data": 1,
       "ontime": 0,
-      "total": 0
+      "total": 1
     },
     {
       "dept": "总体",
       "overdue": 0,
-      "no_data": 2,
-      "ontime": 10,
-      "total": 12
+      "no_data": 9,
+      "ontime": 17,
+      "total": 26
     }
   ],
   "no_meeting_list": [
     {
-      "supervisor": "陈燕",
-      "count": 1
+      "supervisor": "刘晓楠",
+      "count": 3
     },
     {
       "supervisor": "赵倩倩",
+      "count": 2
+    },
+    {
+      "supervisor": "陈燕",
+      "count": 2
+    },
+    {
+      "supervisor": "高伟杰",
+      "count": 1
+    },
+    {
+      "supervisor": "袁嘉艺",
       "count": 1
     }
   ],
@@ -976,164 +986,164 @@ const DATA = {
     {
       "dept": "交付一部",
       "type": "CV",
-      "period": "11.16-11.22",
-      "completed": 83,
+      "period": "11.23-11.29",
+      "completed": 14,
       "overdue": 0,
-      "avg_days": 1.8,
+      "avg_days": 4.4,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付一部",
       "type": "PS",
-      "period": "11.16-11.22",
-      "completed": 218,
+      "period": "11.23-11.29",
+      "completed": 43,
       "overdue": 0,
-      "avg_days": 3.9,
+      "avg_days": 7.2,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付一部",
       "type": "RL",
-      "period": "11.16-11.22",
-      "completed": 107,
+      "period": "11.23-11.29",
+      "completed": 26,
       "overdue": 0,
-      "avg_days": 2.0,
+      "avg_days": 3.3,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付二部",
       "type": "CV",
-      "period": "11.16-11.22",
-      "completed": 76,
-      "overdue": 1,
-      "avg_days": 2.1,
-      "overdue_rate": 1.3
+      "period": "11.23-11.29",
+      "completed": 20,
+      "overdue": 0,
+      "avg_days": 4.3,
+      "overdue_rate": 0.0
     },
     {
       "dept": "交付二部",
       "type": "PS",
-      "period": "11.16-11.22",
-      "completed": 218,
+      "period": "11.23-11.29",
+      "completed": 52,
       "overdue": 0,
-      "avg_days": 3.8,
+      "avg_days": 7.3,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付二部",
       "type": "RL",
-      "period": "11.16-11.22",
-      "completed": 61,
+      "period": "11.23-11.29",
+      "completed": 38,
       "overdue": 0,
-      "avg_days": 2.7,
+      "avg_days": 2.8,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付三部",
       "type": "CV",
-      "period": "11.16-11.22",
-      "completed": 34,
+      "period": "11.23-11.29",
+      "completed": 9,
       "overdue": 0,
-      "avg_days": 1.1,
+      "avg_days": 3.1,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付三部",
       "type": "PS",
-      "period": "11.16-11.22",
-      "completed": 97,
-      "overdue": 2,
+      "period": "11.23-11.29",
+      "completed": 21,
+      "overdue": 0,
+      "avg_days": 4.7,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付三部",
+      "type": "RL",
+      "period": "11.23-11.29",
+      "completed": 16,
+      "overdue": 0,
+      "avg_days": 1.6,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付六部",
+      "type": "CV",
+      "period": "11.23-11.29",
+      "completed": 6,
+      "overdue": 0,
+      "avg_days": 3.0,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付六部",
+      "type": "PS",
+      "period": "11.23-11.29",
+      "completed": 16,
+      "overdue": 0,
+      "avg_days": 5.1,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付六部",
+      "type": "RL",
+      "period": "11.23-11.29",
+      "completed": 21,
+      "overdue": 0,
+      "avg_days": 3.2,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付七部",
+      "type": "CV",
+      "period": "11.23-11.29",
+      "completed": 6,
+      "overdue": 0,
+      "avg_days": 5.5,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付七部",
+      "type": "PS",
+      "period": "11.23-11.29",
+      "completed": 17,
+      "overdue": 0,
+      "avg_days": 6.0,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付七部",
+      "type": "RL",
+      "period": "11.23-11.29",
+      "completed": 11,
+      "overdue": 0,
+      "avg_days": 3.6,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "总体",
+      "type": "CV",
+      "period": "11.23-11.29",
+      "completed": 55,
+      "overdue": 0,
       "avg_days": 4.1,
-      "overdue_rate": 2.1
-    },
-    {
-      "dept": "交付三部",
-      "type": "RL",
-      "period": "11.16-11.22",
-      "completed": 41,
-      "overdue": 0,
-      "avg_days": 2.3,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付六部",
-      "type": "CV",
-      "period": "11.16-11.22",
-      "completed": 49,
-      "overdue": 1,
-      "avg_days": 1.9,
-      "overdue_rate": 2.0
-    },
-    {
-      "dept": "交付六部",
-      "type": "PS",
-      "period": "11.16-11.22",
-      "completed": 127,
-      "overdue": 0,
-      "avg_days": 3.7,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付六部",
-      "type": "RL",
-      "period": "11.16-11.22",
-      "completed": 48,
-      "overdue": 1,
-      "avg_days": 2.6,
-      "overdue_rate": 2.1
-    },
-    {
-      "dept": "交付七部",
-      "type": "CV",
-      "period": "11.16-11.22",
-      "completed": 24,
-      "overdue": 0,
-      "avg_days": 1.5,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付七部",
-      "type": "PS",
-      "period": "11.16-11.22",
-      "completed": 87,
-      "overdue": 0,
-      "avg_days": 3.5,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付七部",
-      "type": "RL",
-      "period": "11.16-11.22",
-      "completed": 24,
-      "overdue": 0,
-      "avg_days": 2.0,
       "overdue_rate": 0.0
     },
     {
       "dept": "总体",
-      "type": "CV",
-      "period": "11.16-11.22",
-      "completed": 266,
-      "overdue": 2,
-      "avg_days": 1.8,
-      "overdue_rate": 0.8
-    },
-    {
-      "dept": "总体",
       "type": "PS",
-      "period": "11.16-11.22",
-      "completed": 747,
-      "overdue": 2,
-      "avg_days": 3.8,
-      "overdue_rate": 0.3
+      "period": "11.23-11.29",
+      "completed": 149,
+      "overdue": 0,
+      "avg_days": 6.5,
+      "overdue_rate": 0.0
     },
     {
       "dept": "总体",
       "type": "RL",
-      "period": "11.16-11.22",
-      "completed": 281,
-      "overdue": 1,
-      "avg_days": 2.3,
-      "overdue_rate": 0.4
+      "period": "11.23-11.29",
+      "completed": 112,
+      "overdue": 0,
+      "avg_days": 2.9,
+      "overdue_rate": 0.0
     }
   ],
   "dept_delivery_monthly": [
@@ -1141,376 +1151,411 @@ const DATA = {
       "dept": "交付一部",
       "type": "CV",
       "period": "11月",
-      "completed": 283,
+      "completed": 72,
       "overdue": 0,
-      "avg_days": 1.9,
+      "avg_days": 4.1,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付一部",
       "type": "PS",
       "period": "11月",
-      "completed": 707,
+      "completed": 145,
       "overdue": 0,
-      "avg_days": 3.9,
+      "avg_days": 8.0,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付一部",
       "type": "RL",
       "period": "11月",
-      "completed": 338,
+      "completed": 146,
       "overdue": 0,
-      "avg_days": 2.4,
+      "avg_days": 3.2,
       "overdue_rate": 0.0
     },
     {
       "dept": "交付二部",
+      "type": "CV",
+      "period": "11月",
+      "completed": 101,
+      "overdue": 1,
+      "avg_days": 4.5,
+      "overdue_rate": 1.0
+    },
+    {
+      "dept": "交付二部",
+      "type": "PS",
+      "period": "11月",
+      "completed": 205,
+      "overdue": 2,
+      "avg_days": 9.0,
+      "overdue_rate": 1.0
+    },
+    {
+      "dept": "交付二部",
+      "type": "RL",
+      "period": "11月",
+      "completed": 156,
+      "overdue": 0,
+      "avg_days": 2.9,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付三部",
+      "type": "CV",
+      "period": "11月",
+      "completed": 38,
+      "overdue": 0,
+      "avg_days": 3.9,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付三部",
+      "type": "PS",
+      "period": "11月",
+      "completed": 85,
+      "overdue": 3,
+      "avg_days": 10.0,
+      "overdue_rate": 3.5
+    },
+    {
+      "dept": "交付三部",
+      "type": "RL",
+      "period": "11月",
+      "completed": 63,
+      "overdue": 1,
+      "avg_days": 3.6,
+      "overdue_rate": 1.6
+    },
+    {
+      "dept": "交付六部",
+      "type": "CV",
+      "period": "11月",
+      "completed": 47,
+      "overdue": 0,
+      "avg_days": 3.5,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付六部",
+      "type": "PS",
+      "period": "11月",
+      "completed": 70,
+      "overdue": 0,
+      "avg_days": 7.2,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付六部",
+      "type": "RL",
+      "period": "11月",
+      "completed": 71,
+      "overdue": 1,
+      "avg_days": 2.6,
+      "overdue_rate": 1.4
+    },
+    {
+      "dept": "交付七部",
+      "type": "CV",
+      "period": "11月",
+      "completed": 23,
+      "overdue": 0,
+      "avg_days": 4.3,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "交付七部",
+      "type": "PS",
+      "period": "11月",
+      "completed": 74,
+      "overdue": 3,
+      "avg_days": 9.9,
+      "overdue_rate": 4.1
+    },
+    {
+      "dept": "交付七部",
+      "type": "RL",
+      "period": "11月",
+      "completed": 53,
+      "overdue": 0,
+      "avg_days": 2.8,
+      "overdue_rate": 0.0
+    },
+    {
+      "dept": "总体",
       "type": "CV",
       "period": "11月",
       "completed": 281,
       "overdue": 1,
-      "avg_days": 1.9,
-      "overdue_rate": 0.4
-    },
-    {
-      "dept": "交付二部",
-      "type": "PS",
-      "period": "11月",
-      "completed": 737,
-      "overdue": 2,
-      "avg_days": 4.3,
-      "overdue_rate": 0.3
-    },
-    {
-      "dept": "交付二部",
-      "type": "RL",
-      "period": "11月",
-      "completed": 294,
-      "overdue": 0,
-      "avg_days": 2.4,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付三部",
-      "type": "CV",
-      "period": "11月",
-      "completed": 132,
-      "overdue": 0,
-      "avg_days": 1.7,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付三部",
-      "type": "PS",
-      "period": "11月",
-      "completed": 368,
-      "overdue": 3,
-      "avg_days": 4.7,
-      "overdue_rate": 0.8
-    },
-    {
-      "dept": "交付三部",
-      "type": "RL",
-      "period": "11月",
-      "completed": 118,
-      "overdue": 1,
-      "avg_days": 3.3,
-      "overdue_rate": 0.8
-    },
-    {
-      "dept": "交付六部",
-      "type": "CV",
-      "period": "11月",
-      "completed": 150,
-      "overdue": 1,
-      "avg_days": 2.0,
-      "overdue_rate": 0.7
-    },
-    {
-      "dept": "交付六部",
-      "type": "PS",
-      "period": "11月",
-      "completed": 286,
-      "overdue": 0,
-      "avg_days": 3.9,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "交付六部",
-      "type": "RL",
-      "period": "11月",
-      "completed": 145,
-      "overdue": 1,
-      "avg_days": 2.1,
-      "overdue_rate": 0.7
-    },
-    {
-      "dept": "交付七部",
-      "type": "CV",
-      "period": "11月",
-      "completed": 91,
-      "overdue": 1,
-      "avg_days": 1.7,
-      "overdue_rate": 1.1
-    },
-    {
-      "dept": "交付七部",
-      "type": "PS",
-      "period": "11月",
-      "completed": 312,
-      "overdue": 4,
-      "avg_days": 4.8,
-      "overdue_rate": 1.3
-    },
-    {
-      "dept": "交付七部",
-      "type": "RL",
-      "period": "11月",
-      "completed": 99,
-      "overdue": 0,
-      "avg_days": 2.2,
-      "overdue_rate": 0.0
-    },
-    {
-      "dept": "总体",
-      "type": "CV",
-      "period": "11月",
-      "completed": 937,
-      "overdue": 3,
-      "avg_days": 1.9,
-      "overdue_rate": 0.3
-    },
-    {
-      "dept": "总体",
-      "type": "PS",
-      "period": "11月",
-      "completed": 2410,
-      "overdue": 9,
-      "avg_days": 4.3,
+      "avg_days": 4.1,
       "overdue_rate": 0.4
     },
     {
       "dept": "总体",
+      "type": "PS",
+      "period": "11月",
+      "completed": 579,
+      "overdue": 8,
+      "avg_days": 8.8,
+      "overdue_rate": 1.4
+    },
+    {
+      "dept": "总体",
       "type": "RL",
       "period": "11月",
-      "completed": 994,
+      "completed": 489,
       "overdue": 2,
-      "avg_days": 2.4,
-      "overdue_rate": 0.2
+      "avg_days": 3.0,
+      "overdue_rate": 0.4
     }
   ],
   "ai_rate_by_supervisor": [
     {
       "name": "郭佳佳",
-      "low": 463,
-      "mid": 6,
-      "high": 13
+      "low": 303,
+      "mid": 24,
+      "high": 1
     },
     {
       "name": "彭明珠",
-      "low": 280,
-      "mid": 19,
-      "high": 3
+      "low": 267,
+      "mid": 14,
+      "high": 11
     },
     {
       "name": "徐萍",
-      "low": 222,
-      "mid": 3,
-      "high": 1
-    },
-    {
-      "name": "蒯冰洁",
-      "low": 196,
-      "mid": 3,
+      "low": 229,
+      "mid": 0,
       "high": 3
     },
     {
+      "name": "孙美冬",
+      "low": 213,
+      "mid": 2,
+      "high": 3
+    },
+    {
+      "name": "蒯冰洁",
+      "low": 195,
+      "mid": 5,
+      "high": 5
+    },
+    {
       "name": "李倩倩",
-      "low": 164,
+      "low": 125,
       "mid": 3,
       "high": 0
     },
     {
-      "name": "孙美冬",
-      "low": 131,
-      "mid": 3,
-      "high": 9
+      "name": "韩子轶",
+      "low": 116,
+      "mid": 0,
+      "high": 0
     },
     {
       "name": "袁嘉艺",
-      "low": 54,
-      "mid": 15,
-      "high": 6
-    },
-    {
-      "name": "刘晓楠",
-      "low": 57,
-      "mid": 8,
-      "high": 0
+      "low": 71,
+      "mid": 4,
+      "high": 3
     },
     {
       "name": "陈娜",
-      "low": 32,
-      "mid": 23,
-      "high": 1
-    },
-    {
-      "name": "蔡丽佳",
-      "low": 30,
-      "mid": 2,
-      "high": 2
-    },
-    {
-      "name": "葛丹丹",
-      "low": 18,
-      "mid": 4,
+      "low": 47,
+      "mid": 6,
       "high": 0
     },
     {
-      "name": "高伟杰",
-      "low": 9,
+      "name": "刘晓楠",
+      "low": 45,
       "mid": 3,
+      "high": 0
+    },
+    {
+      "name": "蔡丽佳",
+      "low": 36,
+      "mid": 1,
+      "high": 3
+    },
+    {
+      "name": "高伟杰",
+      "low": 8,
+      "mid": 6,
       "high": 0
     },
     {
       "name": "陆倩倩",
-      "low": 5,
+      "low": 13,
       "mid": 0,
       "high": 0
     },
     {
       "name": "陈燕",
+      "low": 1,
+      "mid": 3,
+      "high": 0
+    },
+    {
+      "name": "葛丹丹",
       "low": 3,
-      "mid": 1,
+      "mid": 0,
       "high": 0
     }
   ],
   "ai_rate_by_dept": [
     {
       "dept": "交付一部",
-      "low": 414,
-      "mid": 39,
-      "high": 12
+      "low": 466,
+      "mid": 15,
+      "high": 6
     },
     {
       "dept": "交付二部",
-      "low": 522,
-      "mid": 21,
-      "high": 19
+      "low": 503,
+      "mid": 28,
+      "high": 4
     },
     {
       "dept": "交付三部",
-      "low": 240,
-      "mid": 7,
-      "high": 1
+      "low": 232,
+      "mid": 0,
+      "high": 3
     },
     {
       "dept": "交付六部",
-      "low": 283,
-      "mid": 20,
-      "high": 3
+      "low": 268,
+      "mid": 17,
+      "high": 11
     },
     {
       "dept": "交付七部",
-      "low": 205,
-      "mid": 6,
-      "high": 3
+      "low": 203,
+      "mid": 11,
+      "high": 5
     }
   ],
   "web_apply_categories": [
     {
-      "category": "交付二部",
-      "count": 500,
+      "category": "李乔乔",
+      "count": 581,
       "top_items": [
         {
-          "reason": "贡丽",
-          "count": 51
+          "reason": "王楠楠",
+          "count": 57
         },
         {
-          "reason": "仓雨欣",
-          "count": 46
-        },
-        {
-          "reason": "夏萱",
-          "count": 39
-        }
-      ]
-    },
-    {
-      "category": "交付一部",
-      "count": 370,
-      "top_items": [
-        {
-          "reason": "祁棚轩",
-          "count": 44
-        },
-        {
-          "reason": "张惠敏",
-          "count": 43
+          "reason": "丁冰璇",
+          "count": 52
         },
         {
           "reason": "王瑞",
-          "count": 38
-        }
-      ]
-    },
-    {
-      "category": "交付三部",
-      "count": 171,
-      "top_items": [
-        {
-          "reason": "吴江燕",
           "count": 41
-        },
-        {
-          "reason": "刘乐怡",
-          "count": 23
-        },
-        {
-          "reason": "王子怡",
-          "count": 16
         }
       ]
     },
     {
-      "category": "交付六部",
-      "count": 112,
+      "category": "胡心伟",
+      "count": 341,
       "top_items": [
         {
-          "reason": "张子楠",
-          "count": 38
+          "reason": "程薇",
+          "count": 27
         },
         {
-          "reason": "张姝颖",
+          "reason": "苏劲宇",
+          "count": 24
+        },
+        {
+          "reason": "何静语",
+          "count": 19
+        }
+      ]
+    },
+    {
+      "category": "王婉秋",
+      "count": 332,
+      "top_items": [
+        {
+          "reason": "吕海燕",
+          "count": 59
+        },
+        {
+          "reason": "李王琳",
+          "count": 48
+        },
+        {
+          "reason": "张怡",
+          "count": 38
+        }
+      ]
+    },
+    {
+      "category": "李莹莹",
+      "count": 203,
+      "top_items": [
+        {
+          "reason": "李金轩",
           "count": 21
         },
         {
-          "reason": "吕晨雨",
+          "reason": "梁家鑫",
+          "count": 20
+        },
+        {
+          "reason": "叶梦蕾",
+          "count": 20
+        }
+      ]
+    },
+    {
+      "category": "祁棚轩",
+      "count": 141,
+      "top_items": [
+        {
+          "reason": "张惠敏",
+          "count": 28
+        },
+        {
+          "reason": "胡磊",
+          "count": 23
+        },
+        {
+          "reason": "胡清盼",
           "count": 18
         }
       ]
     },
     {
-      "category": "交付七部",
-      "count": 89,
+      "category": "白婧",
+      "count": 133,
       "top_items": [
         {
-          "reason": "于陈龙",
-          "count": 21
+          "reason": "王燕",
+          "count": 44
         },
         {
-          "reason": "高雨萱",
-          "count": 9
+          "reason": "王姣姣",
+          "count": 27
         },
         {
-          "reason": "徐雅轩",
-          "count": 9
+          "reason": "李聪",
+          "count": 25
+        }
+      ]
+    },
+    {
+      "category": "未知组别",
+      "count": 1,
+      "top_items": [
+        {
+          "reason": "徐逸凡售后",
+          "count": 1
         }
       ]
     }
   ],
-  "delivery_includes_mods": true
+  "delivery_includes_mods": false,
+  "delivery_mods_reverted": true
 };
 
 // ============================================================
@@ -1731,7 +1776,13 @@ Chart.defaults.plugins.legend.labels.padding = 16;
 (function() {
   const notice = document.getElementById('deliveryNotice');
   if (!notice) return;
-  if (DATA.delivery_includes_mods) {
+  if (DATA.delivery_mods_reverted) {
+    notice.style.display = 'block';
+    notice.style.background = '#eff6ff';
+    notice.style.borderLeftColor = '#3b82f6';
+    notice.style.color = '#1e40af';
+    notice.innerHTML = 'ℹ️ <strong>口径切回（11.23 起）</strong>：交付时效数据源已切回「不含修改单」口径（修改单不再计入完成量与平均天数），与 11.16-11.22 那周的数值不可直接对比。';
+  } else if (DATA.delivery_includes_mods) {
     notice.style.display = 'block';
     notice.style.background = '#eff6ff';
     notice.style.borderLeftColor = '#3b82f6';
@@ -2003,6 +2054,6 @@ Chart.defaults.plugins.legend.labels.padding = 16;
 })();
 </script>
 </div><!-- /mainContent -->
-<div style="text-align:center;padding:8px;color:#94a3b8;font-size:11px">build 2026-11-23 · v25</div>
+<div style="text-align:center;padding:8px;color:#94a3b8;font-size:11px">build 2026-11-30 · v26</div>
 </body>
 </html>
